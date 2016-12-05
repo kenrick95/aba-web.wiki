@@ -20,4 +20,9 @@
 4. Wait, wait, wait
 5. Results are logged in `logs/PerfTests.log`
 
-
+# Running local unit testing
+1. Using command line, navigate to project folder
+2. `activate fyp` (Windows) or `source activate fyp` (Linux)
+3. `python -m unittest`
+4. Wait for a while
+5. Results are logged in `logs/Tests.log`
