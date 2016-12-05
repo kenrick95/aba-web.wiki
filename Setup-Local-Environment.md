@@ -12,3 +12,12 @@
 3. `python main.py`
 4. Open browser and go to "localhost:5000"
 5. Profit 🤑🤑🤑
+
+# Running performance testing
+1. Using command line, navigate to project folder
+2. `activate fyp` (Windows) or `source activate fyp` (Linux)
+3. `python perf_test.py`
+4. Wait, wait, wait
+5. Results are logged in `logs/PerfTests.log`
+
+
